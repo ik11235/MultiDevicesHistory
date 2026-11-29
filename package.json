@@ -2,7 +2,7 @@
   "devDependencies": {
     "@types/chrome": "^0.0.154",
     "@types/jest": "^27.0.1",
-    "@types/react": "^17.0.19",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^17.0.9",
     "@types/uikit": "^3.3.2",
     "@typescript-eslint/eslint-plugin": "^4.29.2",
@@ -36,7 +36,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "react": "^17.0.2",
+    "react": "^19.3.1",
     "react-dom": "^17.0.2"
   }
 }
