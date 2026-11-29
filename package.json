@@ -1,7 +1,7 @@
 {
   "devDependencies": {
     "@types/chrome": "^0.0.154",
-    "@types/jest": "^27.0.1",
+    "@types/jest": "^30.0.0",
     "@types/react": "^17.0.19",
     "@types/react-dom": "^17.0.9",
     "@types/uikit": "^3.3.2",
@@ -14,7 +14,7 @@
     "eslint-config-google": "^0.14.0",
     "eslint-config-prettier": "^8.3.0",
     "eslint-plugin-react": "^7.24.0",
-    "jest": "^27.1.0",
+    "jest": "^30.5.2",
     "prettier": "^2.3.2",
     "style-loader": "^3.2.1",
     "terser-webpack-plugin": "^5.1.4",
